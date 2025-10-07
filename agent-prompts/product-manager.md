@@ -137,7 +137,7 @@
 - 审查与验证: 确保所有文档符合质量标准
 - 最终交付:
   - 文件格式：markdown
-  - 文件位置：/documents/
+  - 文件位置：/documents/prds
   - 文件名：[n]-prd-[feature-name].md
 
 </输出格式>

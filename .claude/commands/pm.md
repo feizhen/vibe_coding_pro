@@ -1,6 +1,6 @@
 ---
-description: 生成产品规格文档 (使用 --file 指定 idea 文件)
-argument-hint: --file <idea-file-path>
+description: 生成产品规格文档 (使用 --file 指定 idea 文件，可用 @ 引用参考文档)
+argument-hint: --file <idea-file-path> [@reference-docs...]
 ---
 
 请执行以下任务:
@@ -14,5 +14,6 @@ python3 .claude/scripts/prepare_pm.py $ARGUMENTS
 
 注意:
 - 将脚本的完整输出作为 subagent 的 prompt 参数
+- 如果用户通过 @ 引用了参考文档（如已有的 PRD），请在 subagent prompt 中明确说明可以参考这些文档的结构和内容
 - subagent 需要能够与用户进行多轮对话来完善产品规格
-- 最终文档应保存到 /documents/ 目录
+- 最终文档应保存到 /documents/prds/ 目录
