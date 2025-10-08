@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 个人成长规划助手 - UI 设计展示</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    body {
+      background-color: #F8F9FA;
+    }
+  </style>
+</head>
+<body>
+  <div class="min-h-screen bg-[#F8F9FA] py-12 px-4">
+    <!-- 标题区域 -->
+    <div class="max-w-7xl mx-auto mb-12 text-center">
+      <h1 class="text-5xl font-bold text-[#1A1A1A] mb-4 tracking-tight">
+        AI 个人成长规划助手
+      </h1>
+      <p class="text-lg text-[#707070] max-w-2xl mx-auto leading-relaxed">
+        将目标分解为可执行的里程碑,通过智能学习日志记录和定期总结反馈,让目标达成从"想法"变为"现实"
+      </p>
+    </div>
+
+    <!-- 三屏横向展示 -->
+    <div class="max-w-[1400px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- Screen 1: 欢迎页 -->
+        <div class="flex flex-col">
+          <div class="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden">
+            <div class="bg-[#FFFFFF] p-6">
+              <div class="mx-auto max-w-[375px] bg-[#FFFFFF] rounded-[32px] overflow-hidden border-4 border-[#1A1A1A]">
+                <!-- 状态栏 -->
+                <div class="bg-[#FFFFFF] px-6 pt-3 pb-2">
+                  <div class="flex justify-between items-center text-xs font-medium text-[#1A1A1A]">
+                    <span>9:41</span>
+                    <div class="flex gap-1 items-center">
+                      <div class="w-4 h-3 border border-[#1A1A1A] rounded-sm relative">
+                        <div class="absolute inset-0.5 bg-[#1A1A1A] rounded-[1px]"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 欢迎页内容 -->
+                <div class="bg-[#FFFFFF] px-8 py-16 min-h-[667px] flex flex-col">
+                  <!-- Logo 和品牌图标 -->
+                  <div class="flex-1 flex flex-col items-center justify-center">
+                    <div class="mb-8">
+                      <div class="w-16 h-16 bg-[#7FFF00] rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-[#1A1A1A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <h1 class="text-4xl font-bold text-[#1A1A1A] mb-4 text-center tracking-tight leading-tight">
+                      目标达成<br/>从此开始
+                    </h1>
+
+                    <p class="text-base text-[#707070] text-center leading-relaxed mb-12 px-4">
+                      AI 驱动的智能规划,让每一个目标都有清晰的实现路径
+                    </p>
+
+                    <!-- 核心价值点 -->
+                    <div class="w-full space-y-3 mb-12">
+                      <div class="flex items-start gap-3">
+                        <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2.5"></div>
+                        <p class="text-sm text-[#3D3D3D] flex-1 leading-relaxed">
+                          智能目标分解与里程碑规划
+                        </p>
+                      </div>
+                      <div class="flex items-start gap-3">
+                        <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2.5"></div>
+                        <p class="text-sm text-[#3D3D3D] flex-1 leading-relaxed">
+                          多模态学习日志,随时随地记录
+                        </p>
+                      </div>
+                      <div class="flex items-start gap-3">
+                        <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2.5"></div>
+                        <p class="text-sm text-[#3D3D3D] flex-1 leading-relaxed">
+                          AI 主动反馈,让成长看得见
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- CTA 按钮组 -->
+                  <div class="space-y-3">
+                    <button class="w-full h-12 bg-[#1A1A1A] text-white rounded-full font-medium text-base hover:bg-[#000000] transition-all duration-150">
+                      开始使用
+                    </button>
+                    <button class="w-full h-12 bg-white border-[1.5px] border-[#1A1A1A] text-[#1A1A1A] rounded-full font-medium text-base hover:bg-[#F8F9FA] transition-all duration-150 flex items-center justify-center gap-2">
+                      了解更多
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 text-center">
+            <h3 class="text-lg font-semibold text-[#1A1A1A] mb-1">欢迎页</h3>
+            <p class="text-sm text-[#707070]">Welcome Screen</p>
+          </div>
+        </div>
+
+        <!-- Screen 2: 创建目标页 -->
+        <div class="flex flex-col">
+          <div class="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden">
+            <div class="bg-[#FFFFFF] p-6">
+              <div class="mx-auto max-w-[375px] bg-[#FFFFFF] rounded-[32px] overflow-hidden border-4 border-[#1A1A1A]">
+                <!-- 状态栏 -->
+                <div class="bg-[#FFFFFF] px-6 pt-3 pb-2">
+                  <div class="flex justify-between items-center text-xs font-medium text-[#1A1A1A]">
+                    <span>9:41</span>
+                    <div class="flex gap-1 items-center">
+                      <div class="w-4 h-3 border border-[#1A1A1A] rounded-sm relative">
+                        <div class="absolute inset-0.5 bg-[#1A1A1A] rounded-[1px]"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 创建目标页内容 -->
+                <div class="bg-[#FFFFFF] px-6 py-6 min-h-[667px] flex flex-col">
+                  <!-- 标题和进度 -->
+                  <div class="mb-8">
+                    <div class="flex items-center justify-between mb-6">
+                      <h2 class="text-2xl font-semibold text-[#1A1A1A] tracking-tight">
+                        创建目标
+                      </h2>
+                      <span class="text-sm text-[#707070] font-medium">
+                        步骤 1/4
+                      </span>
+                    </div>
+
+                    <!-- 进度条 -->
+                    <div class="w-full h-1.5 bg-[#E8E8E8] rounded-full overflow-hidden">
+                      <div class="h-full w-1/4 bg-[#7FFF00] rounded-full transition-all duration-300"></div>
+                    </div>
+                  </div>
+
+                  <!-- 表单区域 -->
+                  <div class="flex-1 space-y-6">
+                    <!-- 目标名称 -->
+                    <div>
+                      <label class="block text-sm font-semibold text-[#1A1A1A] mb-3 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-[#7FFF00]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <circle cx="12" cy="12" r="10" stroke-width="2"></circle>
+                          <circle cx="12" cy="12" r="3" stroke-width="2"></circle>
+                        </svg>
+                        目标名称
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="例如:学习 Python 编程"
+                        class="w-full h-12 px-4 rounded-lg border-[1.5px] border-[#E8E8E8] text-[#1A1A1A] placeholder:text-[#9E9E9E] focus:border-[#1A1A1A] focus:border-2 focus:outline-none transition-all duration-200"
+                      />
+                    </div>
+
+                    <!-- 预期完成时间 -->
+                    <div>
+                      <label class="block text-sm font-semibold text-[#1A1A1A] mb-3 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-[#7FFF00]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke-width="2"></rect>
+                          <line x1="16" y1="2" x2="16" y2="6" stroke-width="2"></line>
+                          <line x1="8" y1="2" x2="8" y2="6" stroke-width="2"></line>
+                          <line x1="3" y1="10" x2="21" y2="10" stroke-width="2"></line>
+                        </svg>
+                        预期完成时间
+                      </label>
+                      <div class="grid grid-cols-3 gap-3">
+                        <button class="h-12 bg-white border-[1.5px] border-[#E8E8E8] rounded-lg text-[#1A1A1A] font-medium text-sm hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                          1个月
+                        </button>
+                        <button class="h-12 bg-[#1A1A1A] border-[1.5px] border-[#1A1A1A] rounded-lg text-white font-medium text-sm transition-all duration-150">
+                          3个月
+                        </button>
+                        <button class="h-12 bg-white border-[1.5px] border-[#E8E8E8] rounded-lg text-[#1A1A1A] font-medium text-sm hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                          6个月
+                        </button>
+                      </div>
+                      <input
+                        type="text"
+                        placeholder="或自定义时间"
+                        class="w-full h-12 px-4 mt-3 rounded-lg border-[1.5px] border-[#E8E8E8] text-[#1A1A1A] placeholder:text-[#9E9E9E] focus:border-[#1A1A1A] focus:border-2 focus:outline-none transition-all duration-200"
+                      />
+                    </div>
+
+                    <!-- 每天投入时间 -->
+                    <div>
+                      <label class="block text-sm font-semibold text-[#1A1A1A] mb-3 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-[#7FFF00]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <circle cx="12" cy="12" r="10" stroke-width="2"></circle>
+                          <polyline points="12 6 12 12 16 14" stroke-width="2"></polyline>
+                        </svg>
+                        每天投入时间
+                      </label>
+                      <div class="grid grid-cols-4 gap-2">
+                        <button class="h-10 bg-white border-[1.5px] border-[#E8E8E8] rounded-lg text-[#1A1A1A] font-medium text-sm hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                          30分钟
+                        </button>
+                        <button class="h-10 bg-[#1A1A1A] border-[1.5px] border-[#1A1A1A] rounded-lg text-white font-medium text-sm transition-all duration-150">
+                          1小时
+                        </button>
+                        <button class="h-10 bg-white border-[1.5px] border-[#E8E8E8] rounded-lg text-[#1A1A1A] font-medium text-sm hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                          2小时
+                        </button>
+                        <button class="h-10 bg-white border-[1.5px] border-[#E8E8E8] rounded-lg text-[#1A1A1A] font-medium text-sm hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                          3小时+
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- 当前基础 -->
+                    <div>
+                      <label class="block text-sm font-semibold text-[#1A1A1A] mb-3">
+                        当前基础
+                      </label>
+                      <textarea
+                        placeholder="简单描述你的当前水平和已有经验..."
+                        rows="3"
+                        class="w-full px-4 py-3 rounded-lg border-[1.5px] border-[#E8E8E8] text-[#1A1A1A] placeholder:text-[#9E9E9E] focus:border-[#1A1A1A] focus:border-2 focus:outline-none transition-all duration-200 resize-none"
+                      ></textarea>
+                    </div>
+                  </div>
+
+                  <!-- 底部按钮 -->
+                  <div class="mt-6 flex gap-3">
+                    <button class="flex-1 h-12 bg-white border-[1.5px] border-[#E8E8E8] text-[#1A1A1A] rounded-full font-medium text-base hover:border-[#1A1A1A] hover:bg-[#F8F9FA] transition-all duration-150">
+                      上一步
+                    </button>
+                    <button class="flex-1 h-12 bg-[#1A1A1A] text-white rounded-full font-medium text-base hover:bg-[#000000] transition-all duration-150 flex items-center justify-center gap-2">
+                      下一步
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <polyline points="9 18 15 12 9 6" stroke-width="2"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 text-center">
+            <h3 class="text-lg font-semibold text-[#1A1A1A] mb-1">创建目标页</h3>
+            <p class="text-sm text-[#707070]">Create Goal Screen</p>
+          </div>
+        </div>
+
+        <!-- Screen 3: 学习日志记录页 -->
+        <div class="flex flex-col">
+          <div class="bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] overflow-hidden">
+            <div class="bg-[#FFFFFF] p-6">
+              <div class="mx-auto max-w-[375px] bg-[#FFFFFF] rounded-[32px] overflow-hidden border-4 border-[#1A1A1A]">
+                <!-- 状态栏 -->
+                <div class="bg-[#FFFFFF] px-6 pt-3 pb-2">
+                  <div class="flex justify-between items-center text-xs font-medium text-[#1A1A1A]">
+                    <span>9:41</span>
+                    <div class="flex gap-1 items-center">
+                      <div class="w-4 h-3 border border-[#1A1A1A] rounded-sm relative">
+                        <div class="absolute inset-0.5 bg-[#1A1A1A] rounded-[1px]"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 学习日志页内容 -->
+                <div class="bg-[#FFFFFF] px-6 py-6 min-h-[667px] flex flex-col">
+                  <!-- 顶部信息 -->
+                  <div class="mb-6">
+                    <div class="flex items-center justify-between mb-4">
+                      <div>
+                        <h2 class="text-2xl font-semibold text-[#1A1A1A] tracking-tight">
+                          今日学习
+                        </h2>
+                        <p class="text-sm text-[#707070] mt-1">
+                          2025年10月8日 星期三
+                        </p>
+                      </div>
+                      <div class="text-right">
+                        <div class="text-xs font-semibold text-[#707070] uppercase tracking-wide mb-1">
+                          今日时长
+                        </div>
+                        <div class="text-2xl font-bold text-[#7FFF00]">
+                          2.5h
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 目标进度卡片 -->
+                    <div class="bg-[#E5FFD9] rounded-xl p-4">
+                      <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-semibold text-[#1A1A1A]">
+                          学习 Python 编程
+                        </span>
+                        <span class="text-xs font-semibold text-[#3D3D3D]">
+                          第 15 天
+                        </span>
+                      </div>
+                      <div class="w-full h-2 bg-white rounded-full overflow-hidden">
+                        <div class="h-full w-1/3 bg-[#7FFF00] rounded-full"></div>
+                      </div>
+                      <div class="flex justify-between mt-2">
+                        <span class="text-xs text-[#3D3D3D]">已完成 33%</span>
+                        <span class="text-xs text-[#3D3D3D]">还剩 30 天</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 多模态输入区域 -->
+                  <div class="flex-1">
+                    <div class="mb-4">
+                      <label class="block text-sm font-semibold text-[#1A1A1A] mb-3">
+                        记录今天的学习内容
+                      </label>
+                      <textarea
+                        placeholder="今天学习了什么?有什么收获或疑问?"
+                        rows="4"
+                        class="w-full px-4 py-3 rounded-lg border-[1.5px] border-[#E8E8E8] text-[#1A1A1A] placeholder:text-[#9E9E9E] focus:border-[#1A1A1A] focus:border-2 focus:outline-none transition-all duration-200 resize-none"
+                      ></textarea>
+                    </div>
+
+                    <!-- 快捷输入按钮 -->
+                    <div class="grid grid-cols-4 gap-2 mb-6">
+                      <button class="flex flex-col items-center justify-center p-3 bg-[#F8F9FA] rounded-lg hover:bg-[#E8E8E8] transition-all duration-150">
+                        <svg class="w-5 h-5 text-[#1A1A1A] mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke-width="2"></rect>
+                          <circle cx="8.5" cy="8.5" r="1.5" stroke-width="2"></circle>
+                          <polyline points="21 15 16 10 5 21" stroke-width="2"></polyline>
+                        </svg>
+                        <span class="text-xs text-[#3D3D3D] font-medium">图片</span>
+                      </button>
+                      <button class="flex flex-col items-center justify-center p-3 bg-[#F8F9FA] rounded-lg hover:bg-[#E8E8E8] transition-all duration-150">
+                        <svg class="w-5 h-5 text-[#1A1A1A] mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" stroke-width="2"></path>
+                          <path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke-width="2"></path>
+                          <line x1="12" y1="19" x2="12" y2="23" stroke-width="2"></line>
+                          <line x1="8" y1="23" x2="16" y2="23" stroke-width="2"></line>
+                        </svg>
+                        <span class="text-xs text-[#3D3D3D] font-medium">语音</span>
+                      </button>
+                      <button class="flex flex-col items-center justify-center p-3 bg-[#F8F9FA] rounded-lg hover:bg-[#E8E8E8] transition-all duration-150">
+                        <svg class="w-5 h-5 text-[#1A1A1A] mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" stroke-width="2"></path>
+                          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" stroke-width="2"></path>
+                        </svg>
+                        <span class="text-xs text-[#3D3D3D] font-medium">链接</span>
+                      </button>
+                      <button class="flex flex-col items-center justify-center p-3 bg-[#F8F9FA] rounded-lg hover:bg-[#E8E8E8] transition-all duration-150">
+                        <svg class="w-5 h-5 text-[#1A1A1A] mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path d="M9 11l3 3L22 4" stroke-width="2"></path>
+                          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke-width="2"></path>
+                        </svg>
+                        <span class="text-xs text-[#3D3D3D] font-medium">待办</span>
+                      </button>
+                    </div>
+
+                    <!-- 今日已记录 -->
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <h3 class="text-sm font-semibold text-[#1A1A1A]">
+                          今日已记录
+                        </h3>
+                        <span class="text-xs text-[#707070]">3 条</span>
+                      </div>
+
+                      <div class="space-y-3">
+                        <!-- 记录项 1 -->
+                        <div class="bg-[#F8F9FA] rounded-lg p-3">
+                          <div class="flex items-start justify-between mb-2">
+                            <span class="text-xs text-[#707070]">14:30</span>
+                            <span class="text-xs font-semibold text-[#7FFF00]">45 分钟</span>
+                          </div>
+                          <p class="text-sm text-[#1A1A1A] leading-relaxed">
+                            学习了 Python 函数的高级用法,包括装饰器和闭包
+                          </p>
+                        </div>
+
+                        <!-- 记录项 2 -->
+                        <div class="bg-[#F8F9FA] rounded-lg p-3">
+                          <div class="flex items-start justify-between mb-2">
+                            <span class="text-xs text-[#707070]">16:00</span>
+                            <span class="text-xs font-semibold text-[#7FFF00]">1.5 小时</span>
+                          </div>
+                          <p class="text-sm text-[#1A1A1A] leading-relaxed mb-2">
+                            完成了课后练习题 5 道
+                          </p>
+                          <div class="flex items-center gap-2">
+                            <div class="flex items-center gap-1 text-xs text-[#3D3D3D]">
+                              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 11l3 3L22 4" stroke-width="2"></path>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke-width="2"></path>
+                              </svg>
+                              <span>3 个待办已完成</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 底部保存按钮 -->
+                  <div class="mt-6">
+                    <button class="w-full h-12 bg-[#1A1A1A] text-white rounded-full font-medium text-base hover:bg-[#000000] transition-all duration-150 flex items-center justify-center gap-2">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <line x1="12" y1="5" x2="12" y2="19" stroke-width="2"></line>
+                        <line x1="5" y1="12" x2="19" y2="12" stroke-width="2"></line>
+                      </svg>
+                      保存记录
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 text-center">
+            <h3 class="text-lg font-semibold text-[#1A1A1A] mb-1">学习日志记录页</h3>
+            <p class="text-sm text-[#707070]">Daily Journal Screen</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- 设计规范说明 -->
+    <div class="max-w-[1400px] mx-auto mt-16 bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] p-8">
+      <h2 class="text-2xl font-bold text-[#1A1A1A] mb-6">设计规范应用</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="text-base font-semibold text-[#1A1A1A] mb-3">色彩系统</h3>
+          <div class="space-y-2 text-sm text-[#707070]">
+            <div class="flex items-center gap-2">
+              <div class="w-4 h-4 bg-[#1A1A1A] rounded"></div>
+              <span>主黑色 #1A1A1A</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-4 h-4 bg-[#7FFF00] rounded"></div>
+              <span>品牌绿色 #7FFF00</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-4 h-4 bg-[#E5FFD9] rounded border border-[#E8E8E8]"></div>
+              <span>强调浅绿色 #E5FFD9</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="w-4 h-4 bg-[#F8F9FA] rounded border border-[#E8E8E8]"></div>
+              <span>背景浅灰色 #F8F9FA</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-base font-semibold text-[#1A1A1A] mb-3">排版系统</h3>
+          <div class="space-y-2 text-sm text-[#707070]">
+            <p>字体:Inter (Web)</p>
+            <p>H1-H4:24-48px, Semibold/Bold</p>
+            <p>正文:14-16px, Regular</p>
+            <p>按钮:16px, Medium</p>
+            <p>说明:12px, Regular</p>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-base font-semibold text-[#1A1A1A] mb-3">组件特征</h3>
+          <div class="space-y-2 text-sm text-[#707070]">
+            <p>按钮圆角:24px (完全圆角)</p>
+            <p>卡片圆角:12-16px</p>
+            <p>输入框圆角:8px</p>
+            <p>品牌图标圆角:12px</p>
+            <p>阴影:0 4px 20px rgba(0,0,0,0.08)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 设计原则 -->
+      <div class="mt-8 pt-8 border-t border-[#E8E8E8]">
+        <h3 class="text-base font-semibold text-[#1A1A1A] mb-4">设计原则</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-[#707070]">
+          <div class="flex items-start gap-2">
+            <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2"></div>
+            <p><strong class="text-[#1A1A1A]">简洁性:</strong> 大胆的简洁设计,配合直观的导航,创造无摩擦的用户体验</p>
+          </div>
+          <div class="flex items-start gap-2">
+            <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2"></div>
+            <p><strong class="text-[#1A1A1A]">留白空间:</strong> 透气的留白空间,辅以战略性的色彩点缀,形成视觉层次</p>
+          </div>
+          <div class="flex items-start gap-2">
+            <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2"></div>
+            <p><strong class="text-[#1A1A1A]">品牌识别:</strong> 使用霓虹绿 (#7FFF00) 作为品牌标识,用于图标和关键强调</p>
+          </div>
+          <div class="flex items-start gap-2">
+            <div class="w-1.5 h-1.5 bg-[#7FFF00] rounded-full mt-2"></div>
+            <p><strong class="text-[#1A1A1A]">内容优先:</strong> 内容优先的布局,优先考虑用户目标而非装饰元素</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
