@@ -1,6 +1,6 @@
 ---
-description: 生成 UX/UI 设计 (使用 --dir 指定参考图片目录, --idea 指定项目背景文件)
-argument-hint: --dir <image-directory> --idea <idea-file-path>
+description: 生成 UX/UI 设计 (使用 --dir 指定参考图片目录, --idea 指定项目背景文件, --prd 可选指定已有 PRD 文件)
+argument-hint: --dir <image-directory> --idea <idea-file-path> [--prd <prd-file-path>]
 ---
 
 请执行以下任务:

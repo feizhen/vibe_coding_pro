@@ -1,7 +1,7 @@
-import GoalPlannerShowcase from './GoalPlannerShowcase';
+import GoalAchievementShowcase from './GoalAchievementShowcase';
 
 function App() {
-  return <GoalPlannerShowcase />;
+  return <GoalAchievementShowcase />;
 }
 
 export default App;

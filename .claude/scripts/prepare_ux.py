@@ -91,6 +91,11 @@ def main():
         required=True,
         help='项目背景/idea 文件路径'
     )
+    parser.add_argument(
+        '--prd',
+        required=False,
+        help='已有的 PRD 文件路径（可选，如果指定则跳过 PRD 生成步骤）'
+    )
 
     args = parser.parse_args()
 
@@ -106,6 +111,15 @@ def main():
     idea_file = Path(args.idea)
     if not idea_file.is_absolute():
         idea_file = script_dir / idea_file
+
+    # 处理 PRD 文件路径（如果提供）
+    prd_file = None
+    prd_content = None
+    if args.prd:
+        prd_file = Path(args.prd)
+        if not prd_file.is_absolute():
+            prd_file = script_dir / prd_file
+        prd_content = read_file(prd_file)
 
     # 模板文件路径
     design_system_template = script_dir / "agent-prompts" / "ux-designer" / "design-system.md"
@@ -159,33 +173,58 @@ def main():
     print("-" * 80)
     print()
 
-    # 步骤 2: MVP PRD 生成
-    print("## 步骤 2: 生成项目 MVP PRD")
-    print()
-    print("使用 Task tool 启动一个 general-purpose subagent，使用以下提示词:")
-    print()
-    print("```")
-    # 替换项目背景占位符
-    app_overview_complete = app_overview_prompt.replace("{项目背景}", idea_content)
-    print(app_overview_complete)
-    print("```")
-    print()
-    print("将生成的 MVP PRD 保存为变量，用于步骤 3。")
-    print()
-    print("-" * 80)
-    print()
+    # 步骤 2: MVP PRD 生成（如果没有提供 PRD 文件）
+    if not prd_content:
+        print("## 步骤 2: 生成项目 MVP PRD")
+        print()
+        print("使用 Task tool 启动一个 general-purpose subagent，使用以下提示词:")
+        print()
+        print("```")
+        # 替换项目背景占位符
+        app_overview_complete = app_overview_prompt.replace("{项目背景}", idea_content)
+        print(app_overview_complete)
+        print("```")
+        print()
+        print("将生成的 MVP PRD 保存为变量，用于步骤 3。")
+        print()
+        print("-" * 80)
+        print()
+    else:
+        print("## 步骤 2: 使用已有 PRD 文件")
+        print()
+        print(f"✓ 已提供 PRD 文件: {prd_file}")
+        print()
+        print("将跳过 PRD 生成步骤，直接使用提供的 PRD 文件内容。")
+        print()
+        print("-" * 80)
+        print()
 
     # 步骤 3: 生成最终提示词
     print("## 步骤 3: 组合最终 UI 实现提示词")
     print()
-    print("将步骤 1 生成的设计系统和步骤 2 生成的 MVP PRD 组合到以下模板中:")
-    print()
-    print("模板文件: agent-prompts/ux-designer/vibe-design-template.md")
-    print()
-    print("替换规则:")
-    print("  - {项目设计指南} -> 步骤 1 的设计系统输出")
-    print("  - {项目MVP PRD} -> 步骤 2 的 MVP PRD 输出")
-    print()
+    if prd_content:
+        print("将步骤 1 生成的设计系统和提供的 PRD 文件组合到以下模板中:")
+        print()
+        print("模板文件: agent-prompts/ux-designer/vibe-design-template.md")
+        print()
+        print("替换规则:")
+        print("  - {项目设计指南} -> 步骤 1 的设计系统输出")
+        print(f"  - {{项目MVP PRD}} -> {prd_file} 的内容")
+        print()
+        print(f"PRD 文件内容预览（前 500 字符）:")
+        print("```")
+        print(prd_content[:500] + ("..." if len(prd_content) > 500 else ""))
+        print("```")
+        print()
+    else:
+        print("将步骤 1 生成的设计系统和步骤 2 生成的 MVP PRD 组合到以下模板中:")
+        print()
+        print("模板文件: agent-prompts/ux-designer/vibe-design-template.md")
+        print()
+        print("替换规则:")
+        print("  - {项目设计指南} -> 步骤 1 的设计系统输出")
+        print("  - {项目MVP PRD} -> 步骤 2 的 MVP PRD 输出")
+        print()
     print("最终提示词模板:")
     print("```")
     print(vibe_prompt_template)
